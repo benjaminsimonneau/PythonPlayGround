@@ -1,0 +1,9 @@
+structure_dossiers_eraser/
+*.xlsx
+*.xlsm
+.vscode/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
